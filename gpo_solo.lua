@@ -25962,9 +25962,7 @@ v9("ui/solo", function()
     }
 
     local _ = v1354.corner
-    local v1465 = 4007061475 + v1440
 
-    bit32.bxor(v1465, bit32.band(bit32.rshift(v1465, 14), 262143), (bit32.band(bit32.rshift(v1465, 28), 15)))
 end)
 
 v9("ui/compat", function(callback)
