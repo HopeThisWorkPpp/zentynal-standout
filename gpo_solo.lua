@@ -5045,7 +5045,6 @@ v9("hub/main", function(callback)
             elseif connection then
                 local v354, v355 = fn46()
                 if bit32.bxor(v354, 408331571) ~= 497912774 then
-                    bit32.bxor(v354, 1802821063)
                 end
 
                 if (position2 - v355).Magnitude < 6 then
@@ -5276,7 +5275,6 @@ v9("hub/main", function(callback)
                         elseif connection then
                             local v367, v368 = fn46()
                             if bit32.bxor(v367, 408331571) ~= 497912774 then
-                                bit32.bxor(v367, 1802821063)
                             end
 
                             if (position2 - v368).Magnitude < 6 then
@@ -5458,7 +5456,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 local v379, v380 = fn46()
                                 if bit32.bxor(v379, 408331571) ~= 497912774 then
-                                    bit32.bxor(v379, 1802821063)
                                 end
 
                                 if (position2 - v380).Magnitude < 6 then
@@ -5670,7 +5667,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -5882,7 +5878,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -6098,7 +6093,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -6310,7 +6304,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -6522,7 +6515,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -6734,7 +6726,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -6981,7 +6972,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -7220,7 +7210,6 @@ v9("hub/main", function(callback)
                             elseif connection then
                                 v391, v392 = fn46()
                                 if bit32.bxor(v391, 408331571) ~= 497912774 then
-                                    bit32.bxor(v391, 1802821063)
                                 end
 
                                 magnitude = (position2 - v392).Magnitude
@@ -7434,7 +7423,6 @@ v9("hub/main", function(callback)
                     elseif connection then
                         v391, v392 = fn46()
                         if bit32.bxor(v391, 408331571) ~= 497912774 then
-                            bit32.bxor(v391, 1802821063)
                         end
 
                         magnitude = (position2 - v392).Magnitude
@@ -16982,7 +16970,6 @@ v9("hub/main", function(callback)
         locals.v919:AddToggle(arg3, v920)
 
         if v922 ~= 116852896 then
-            bit32.bxor(v922, 2818966409)
         end
     end
 
